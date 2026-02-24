@@ -1,0 +1,332 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+
+}
+#main{
+  height: 100%;
+  width: 100%;
+  
+}
+#header{
+  height: 10vh;/*view pot height :vh weight and width are different from one device to another device , not depend on parent tag it only depend on device*/
+  width: 100%;
+  position: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+   background-color: white;
+   z-index: 200;
+}
+#logo{
+  height: 70%;
+}
+#logo img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.texts{
+  color: rgb(0, 0, 97);
+}
+.texts:hover{
+ color:rgb(0,176,211);
+}
+#contactDetails{
+  font-weight:lighter;
+}
+.icon{
+  padding: 10px;
+  border-radius: 50%;
+}
+.icon:hover{
+  background-color:skyblue;
+}
+#login{
+  padding: 10px;
+  border-radius: 50px;
+}
+#login:hover{
+  background-color: skyblue;
+}
+#try{
+  background-color: green;
+  padding: 10px 20px;
+  color: white;
+}
+#try:hover{
+  background-color: rgb(0, 53, 0);
+}
+#fakeheader{
+  height: 10vh;
+  width: 100%;
+  /* background-color: yellow; */
+}
+#page1{
+  height: 90vh;
+  width: 100%;
+}
+#strip{
+  height: 7%;
+  background-color: rgb(0, 0, 74);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+#content{
+ height: 80%;
+ /* background-color: wheat; */
+ display: flex;
+ align-items: center;
+ justify-content: space-around;
+
+}
+#box1{
+  height:85%;
+  width: 47%;
+  background-color: white;
+  
+}
+#subox{
+  height: 30%;
+  width: 60%;
+}
+#subox1{
+  height: 20%;
+  width: 85%;
+  margin-top: 50px;
+}
+#btns{
+  display: flex; 
+}
+#btn1{
+  text-align: center;
+  margin: 10px;
+  padding: 10px 20px;
+  color: white;
+  background-color: rgb(4, 188, 255);
+  width: 23%;
+  border-radius: 5px;
+}
+#btn1:hover{
+  background-color: rgb(0, 0, 74);
+}
+#btn2{
+  text-align: center;
+  margin: 10px;
+  padding: 10px 20px;
+  color: rgb(4, 188, 255);
+  border: 1px solid rgb(4, 188, 255);
+  width: 23%;
+  border-radius: 5px;
+}
+#btn2:hover{
+  background-color: rgb(243, 250, 253);
+  color: rgb(0, 0, 74);
+  border: 1px solid rgb(0, 0, 74);
+}
+#box2{
+  height:85%;
+  width: 47%;
+
+}
+img{
+  height: 100%;
+  width: 100%;
+}
+#card0{
+  height: 75%;
+  width: 85%;
+  background-color: aqua;
+  z-index: 100;
+  position: relative;
+  top: 15%;
+  left: 10;
+  border-radius: 10px;
+  border: 1px solid rgb(2, 2, 135);
+  overflow: hidden;
+  
+}
+#heading{
+  height: 14%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(0, 0, 74);
+}
+#box1 h1{
+  font-weight: 600;
+  color: rgb(0, 0, 74);
+  font-size: 50px;
+  margin: 40px 10px;
+}
+#box1 p{
+  font-size: x-large;
+  margin: 40px 10px;
+  font-weight: lighter;
+  color: rgb(0, 0, 74);
+}
+#page2{
+  height: 90vh;
+  width: 100%;
+  background-image: url(https://wp.sfdcdigital.com/en-in/wp-content/uploads/sites/21/2023/03/pb-hp-products-bg.png?resize=2048,625) ;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-size: cover; 
+  background-position: center;
+  
+}
+#card1{
+  height: 60%;
+  width: 20%;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+}
+#circle1{
+  height: 40%;
+  width: 100%;
+  border-radius: 10px;
+  background-image: url(https://wp.sfdcdigital.com/en-in/wp-content/uploads/sites/21/2023/03/pb-hp-product-smb_icon-1.jpg?resize=768,433);
+  background-size: cover; 
+  background-position: center;
+}
+ #card1 h2{
+  color: rgb(0, 0, 97);
+  margin: 30px;
+}
+#card1 p{
+  color:rgb(0, 0, 97) ;
+  margin: 30px;
+}
+#card1 u{
+  color: rgb(0, 0, 97);
+  margin: 35px;
+}
+#circle2{
+  height: 40%;
+  width: 100%;
+  border-radius: 10px;
+  background-image: url(https://wp.sfdcdigital.com/en-in/wp-content/uploads/sites/21/2023/03/pb-hp-product-smb_icon-2.jpg?resize=768,433);
+  background-size: cover; 
+  background-position: center;
+}
+#circle3{
+  height: 40%;
+  width: 100%;
+  border-radius: 10px;
+  background-image: url(https://wp.sfdcdigital.com/en-in/wp-content/uploads/sites/21/2023/03/pb-hp-product-smb_icon-3.jpg?resize=768,433);
+  background-size: cover; 
+  background-position: center;
+} 
+#circle4{
+  height: 40%;
+  width: 100%;
+  border-radius: 10px;
+  background-image: url(https://wp.sfdcdigital.com/en-in/wp-content/uploads/sites/21/2023/03/pb-hp-product-smb_icon-4.jpg?resize=768,433);
+  background-size: cover; 
+  background-position: center;
+}
+#card2{
+  height: 60%;
+  width: 20%;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+  
+}
+#card2 h2{
+  color: rgb(0, 0, 97);
+  margin: 30px;
+}
+#card2 p{
+  color:rgb(0, 0, 97) ;
+  margin: 30px;
+}
+#card2 u{
+  color: rgb(0, 0, 97);
+  margin: 35px;
+}
+#card3{
+  height: 60%;
+  width: 20%;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+}
+#card3 h2{
+  color: rgb(0, 0, 97);
+  margin: 30px;
+}
+#card3 p{
+  color:rgb(0, 0, 97) ;
+  margin: 30px;
+}
+#card3 u{
+  color: rgb(0, 0, 97);
+  margin: 35px;
+}
+#card4{
+  height: 60%;
+  width: 20%;
+  background-color: white;
+  border-radius: 10px; 
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+}
+#card4 h2{
+  color: rgb(0, 0, 97);
+  margin: 30px;
+}
+#card4 p{
+  color:rgb(0, 0, 97) ;
+  margin: 30px;
+}
+#card4 u{
+  color: rgb(0, 0, 97);
+  margin: 35px;
+}
+#card1 h2:hover{
+  color: rgb(0,176,211);
+}
+#card2 h2:hover{
+  color: rgb(0,176,211);
+}#card3 h2:hover{
+  color: rgb(0,176,211);
+}#card4 h2:hover{
+  color: rgb(0,176,211);
+}
+#card1 u:hover{
+ color: rgb(0,176,211);
+ 
+}
+#card2 u:hover{
+  color:rgb(0,176,211);
+}#card3 u:hover{
+  color:rgb(0,176,211);
+}#card4 u:hover{
+  color:rgb(0,176,211);
+}
+#view{
+  height: 7%;
+  width: 15%;
+  border: 2px solid rgb(0,176,211);
+  text-align: center;
+  margin-left: 660px;
+  border-radius: 5px;
+  padding: 15px;
+  color:rgb(0,176,211) ;
+}
+#view:hover{
+ color: rgb(0, 0, 97);
+ background-color:rgb(221, 238, 241);
+ border: 2px solid rgb(0, 0, 97);
+}
+

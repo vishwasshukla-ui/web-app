@@ -1,0 +1,256 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+
+}
+#outer{
+height: 1540px;
+width: 1514px;
+border: 1px solid black;
+margin: auto;
+background-color: #eeeeee;
+}
+#one{
+height: 1480px;
+width: 705px;
+border: 1px solid black;
+margin-top: 25px;
+margin-left: 25px; 
+float: left;
+background-color: #eeeeee;
+}
+#two{
+height: 1480px;
+width: 352.5px;
+border: 1px solid black;
+margin-top: 25px;
+margin-left: 25px;
+float: left; 
+background-color: #eeeeee;
+}
+#three{
+height: 1480px;
+width: 352.5px;
+border: 1px solid black;
+margin-top: 25px;
+margin-left: 25px; 
+float: left;
+background-color: #eeeeee;
+}
+#onetop{
+height: 510px;
+width: 705px;
+background-color: white;
+border-radius: 10px 10px 10px 10px;
+border: 1px solid white;
+}
+#onebottom{
+height: 950px;
+width: 705px;
+background-color: #eeeeee;
+margin-top: 25px;
+}
+#left{
+height: 865px;
+width: 340px;
+background-color: #eeeeee;
+float: left;
+border: 0px solid;
+}
+#right{
+height: 865px;
+width: 340px;
+background-color: #eeeeee;
+float: right;
+border: 0px solid;
+}
+#blogger{
+height: 415px;
+width: 338px;
+background-color: #ce483d;
+border-radius: 10px 10px 10px 10px;
+border: 1px solid #ce483d;
+}
+#android{
+height: 500px;
+width: 338px;
+background-color: #8eb021;
+margin-top: 25px;
+border-radius: 10px 10px 10px 10px;
+border: 1px solid #8eb021;
+}
+#chrome{
+height: 505px;
+width: 338px;
+background-color: #79302a;
+border-radius: 10px 10px 10px 10px;
+border: 1px solid #79302a;
+
+}
+#music{
+height: 410px;
+width: 338px;
+background-color: #ffd006;
+margin-top: 25px; 
+border-radius: 10px 10px 10px 10px;
+border: 1px solid #ffd006;
+}
+#blogger-img{
+height: 120px;
+width: 120px;
+border: 1px solid #ce483d;
+margin: 50px auto;
+background-image: url('../img/blogger.png');
+background-size: cover;
+}
+#android-img{
+height: 220px;
+width: 200px;
+border: 1px solid #8eb021;
+margin: 50px auto;
+background-image: url('../img/android.png');
+background-size: cover;
+}
+#chrome-img{
+height: 200px;
+width: 200px;
+border: 1px solid #79302a;
+margin: 50px auto;
+background-image: url("../img/chrome.png");
+background-size: cover;
+}
+#music-img{
+height: 150px;
+width: 150px;
+border: 1px solid #ffd006;
+margin: 40px auto;
+background-image: url("../img/music.png");
+background-size: cover;
+}
+#gmail{
+height: 458px;
+width: 350.5px;
+border: 1px solid #abcbd6;
+background-color: #abcbd6;
+border-radius: 10px 10px 10px 10px;
+}
+#news{
+height: 440px;
+width: 350.5px;
+border: 1px solid #7bc1a1;
+background-color: #7bc1a1;
+border-radius: 10px 10px 10px 10px;
+margin-top: 25px;
+}
+#earth{
+height: 530px;
+width: 350.5px;
+border: 1px solid #101e55;
+background-color: #101e55;
+border-radius: 10px 10px 10px 10px;
+margin-top: 25px;
+}
+#gmail-img{
+height: 200px;
+width: 200px;
+border: 1px solid #abcbd6;
+margin: 50px auto;
+background-image: url("../img/gmail.png");
+background-size: cover;
+}
+#news-img{
+height: 200px;
+width: 200px;
+border: 1px solid #7bc1a1;
+margin: 50px auto;
+background-image: url("../img/news.png");
+background-size: cover;
+}
+#earth-img{
+height: 200px;
+width: 200px;
+border: 1px solid #101e55;
+margin: 75px auto;
+background-image: url("../img/earth.png");
+background-size: cover;
+}
+#map{
+height: 540px;
+width: 350.5px;
+border: 1px solid #f8bd27; 
+background-color: #f8bd27;
+border-radius: 10px 10px 10px 10px;
+}
+#search{
+height: 460px;
+width: 350.5px;
+border: 1px solid #2a70e8;
+background-color: #2a70e8;
+border-radius: 10px 10px 10px 10px;
+margin-top: 25px;
+}
+#youtube{
+height: 425px;
+width: 350.5px;
+border: 1px solid #2b2423;
+background-color: #2b2423;
+border-radius: 10px 10px 10px 10px;
+margin-top: 25px;
+}
+#map-img{
+height: 200px;
+width: 200px;
+border: 1px solid #f8bd27;
+margin: 50px auto;
+background-image: url("../img/map.png");
+background-size: cover;
+}
+#search-img{
+height: 200px;
+width: 200px;
+border: 1px solid #2a70e8;
+margin: 50px auto;
+background-image: url("../img/search.png");
+background-size: cover;
+}
+#youtube-img{
+height: 120px;
+width: 165px;
+border: 1px solid #2b2423;
+margin: 50px auto;
+background-image: url("../img/youtube.png");
+background-size: cover;
+}
+#text{
+height: 510px;
+width: 400px;
+background-color: white;
+float: left;
+}
+#design{
+height: 510px;
+width: 300px;
+background-color: white;
+float: left;
+}
+#text p{
+padding-left: 50px; 
+padding-top: 50px; 
+letter-spacing: 1px;
+text-align: left;
+font-size: 38px;
+color: black;
+font-family: Arial;
+}
+#text #small{
+padding-left: 50px; 
+text-align: left;
+font-size: 18px;
+color: black;
+font-family: Arial;
+}

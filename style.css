@@ -1,0 +1,213 @@
+/* === RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* === GENERAL === */
+body {
+  font-family: "Poppins", sans-serif;
+  color: white;
+  background-color: #111;
+  overflow-x: hidden;
+}
+
+/* === HEADER === */
+header {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 3;
+  transition: background 0.4s ease;
+}
+
+header.scrolled {
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(8px);
+}
+
+.logo img {
+  width: 130px;
+}
+
+header ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+header ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.3s;
+}
+
+header ul li a:hover {
+  color: #ff2e2e;
+  transform: scale(1.1);
+}
+
+/* === HERO SECTION === */
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.5);
+  z-index: 0;
+}
+
+.hero-content {
+  z-index: 2;
+}
+
+.hero-content p {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  animation: fadeInUp 1s ease;
+}
+
+.hero-content input {
+  width: 400px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 30px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.9);
+  color: #222;
+  transition: all 0.3s ease;
+}
+
+.hero-content input:focus {
+  box-shadow: 0 0 20px #ff2e2e;
+  transform: scale(1.05);
+}
+
+/* === INFO SECTION === */
+.info {
+  background-color: #1a1a1a;
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.info h2 {
+  color: #ff2e2e;
+  font-size: 2.3rem;
+  margin-bottom: 50px;
+}
+
+.info-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  background: #222;
+  border-radius: 15px;
+  padding: 30px;
+  width: 280px;
+  text-align: center;
+  transition: all 0.4s ease;
+  box-shadow: 0 0 10px rgba(255, 46, 46, 0.1);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(255, 46, 46, 0.5);
+}
+
+.card img {
+  width: 70px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  color: #ff4d4d;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #ccc;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* === FOOTER === */
+footer {
+  background: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9rem;
+}
+
+/* === ANIMATIONS === */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  header ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-content p {
+    font-size: 1.8rem;
+  }
+
+  .hero-content input {
+    width: 90%;
+  }
+
+  .info-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
